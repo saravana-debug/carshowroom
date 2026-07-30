@@ -1,0 +1,132 @@
+/* ==========================
+   INVENTORY PAGE CSS
+========================== */
+
+.inventory {
+    background: #0f0f0f;
+    padding: 80px 8%;
+}
+
+.inventory .car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.inventory .card {
+    background: #1a1a1a;
+    border: 1px solid #2c2c2c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.inventory .card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+    box-shadow: 0 15px 30px rgba(212,175,55,0.3);
+}
+
+.inventory .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.inventory .card h3 {
+    color: #d4af37;
+    font-size: 26px;
+    padding: 20px 20px 10px;
+}
+
+.inventory .card p {
+    color: #ddd;
+    padding: 0 20px;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.inventory .card h2 {
+    color: #fff;
+    padding: 15px 20px;
+    font-size: 30px;
+}
+
+.inventory .btn-small {
+    display: inline-block;
+    margin: 0 20px 20px;
+    padding: 12px 22px;
+    background: #d4af37;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.inventory .btn-small:hover {
+    background: #fff;
+    color: #000;
+}
+
+.search-section {
+    background: #111;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.search-section input {
+    width: 350px;
+    max-width: 100%;
+    padding: 14px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #1e1e1e;
+    color: #fff;
+    font-size: 16px;
+}
+
+.search-section input::placeholder {
+    color: #aaa;
+}
+
+.search-section button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 5px;
+    background: #d4af37;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-section button:hover {
+    background: #fff;
+}
+
+@media (max-width: 768px) {
+    .inventory {
+        padding: 60px 5%;
+    }
+
+    .inventory .car-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-section input,
+    .search-section button {
+        width: 100%;
+        max-width: 400px;
+    }
+}
